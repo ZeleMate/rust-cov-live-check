@@ -16,12 +16,17 @@ pub fn farewell(name: &str) -> String {
 
 #[cfg(test)]
 mod tests {
-    use super::greet;
+    use super::{farewell, greet};
     use proptest::prelude::*;
 
     #[test]
     fn greets_by_name() {
         assert_eq!(greet("world"), "Hello, world!");
+    }
+
+    #[test]
+    fn bids_farewell() {
+        assert_eq!(farewell("world"), "Goodbye, world!");
     }
 
     proptest! {

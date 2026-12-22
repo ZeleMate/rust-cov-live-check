@@ -17,3 +17,13 @@ pub fn classify(n: i32) -> &'static str {
         Ordering::Greater => "positive",
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::add;
+
+    #[test]
+    fn adds_numbers() {
+        assert_eq!(add(2, 3), 5);
+    }
+}
