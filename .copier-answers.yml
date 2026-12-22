@@ -1,0 +1,22 @@
+# Changes here will be overwritten by Copier. Do not edit by hand; run `copier update`.
+_commit: v2.3.0-9-g8d1948d
+_src_path: /Users/zelenyianszkimate/Developer/repos/repo-template
+agentic: false
+ai_reviewers: []
+author_email: test@example.com
+author_name: Máté Zelenyiánszki
+description: 'Throwaway repo: live check for Rust coverage in ZeleMate/workflows'
+extra_ecosystems: []
+github_owner: ZeleMate
+github_plan: free
+languages:
+- rust
+license: MIT
+project_name: Rust Cov Live Check
+project_slug: rust-cov-live-check
+publishes: false
+quality_platform: none
+repo_name: rust-cov-live-check
+rust_msrv: '1.97'
+rust_toolchain: 1.99.0
+visibility: public

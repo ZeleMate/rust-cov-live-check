@@ -1,0 +1,37 @@
+{
+  "_comment": "Written by the repo template from includes/languages.json (ADR 0006); refreshed by copier update. For scripts and skills: the checks AGENTS.md documents (run each in dir, in order), the lock command and the registry `publishes` sends packages to (null: none).",
+  "languages": [
+    {
+      "checks": [
+        {
+          "name": "format",
+          "run": "cargo fmt --check"
+        },
+        {
+          "name": "lint",
+          "run": "cargo clippy --all-targets --locked -- -D warnings"
+        },
+        {
+          "name": "test",
+          "run": "cargo nextest run --locked",
+          "tool": "cargo-nextest"
+        },
+        {
+          "name": "doctest",
+          "run": "cargo test --doc --locked"
+        },
+        {
+          "name": "deny",
+          "run": "cargo deny check",
+          "tool": "cargo-deny"
+        }
+      ],
+      "dir": ".",
+      "id": "rust",
+      "lock": "cargo generate-lockfile",
+      "name": "Rust",
+      "registry": "crates.io",
+      "toolchain": "cargo"
+    }
+  ]
+}

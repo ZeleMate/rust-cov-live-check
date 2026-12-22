@@ -1,0 +1,21 @@
+[package]
+name = "rust-cov-live-check"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+description = "Throwaway repo: live check for Rust coverage in ZeleMate/workflows"
+license = "MIT"
+repository = "https://github.com/ZeleMate/rust-cov-live-check"
+publish = false
+
+[dependencies]
+
+[dev-dependencies]
+proptest = "1"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
