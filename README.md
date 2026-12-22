@@ -24,3 +24,5 @@ See [AGENTS.md](AGENTS.md) for the build, lint and test commands.
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
+
+Live check note for non-Rust PR.
